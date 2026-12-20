@@ -1,0 +1,26 @@
+# Visual Studio 缓存
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 编译产物
+bin/
+build/
+obj/
+Intermediates/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+*.idb
+
+# 依赖库（体积大，视情况决定要不要忽略）
+# Dependencies/
+
+# 杂项
+*.tmp
+*.bak
+Thumbs.db

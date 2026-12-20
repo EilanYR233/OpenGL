@@ -1,0 +1,37 @@
+# ===== Visual Studio 缓存（任意层级）=====
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ===== 编译产物（任意层级）=====
+bin/
+build/
+obj/
+Intermediates/
+*.recipe
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.exp
+
+# ===== 依赖库：只踢二进制，保留 include 下的头文件 =====
+**/Dependencies/**/*.lib
+**/Dependencies/**/*.dll
+**/Dependencies/**/*.pdb
+**/Dependencies/**/*.exe
+
+# =====（备选）想连头文件也一起不入库，就把上面 5 行注释掉，改用下面这行 =====
+# Dependencies/
+
+# ===== ImGui 运行时配置 =====
+imgui.ini
+
+# ===== 杂项 =====
+*.tmp
+*.bak
+Thumbs.db
