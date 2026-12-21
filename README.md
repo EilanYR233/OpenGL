@@ -124,7 +124,7 @@
 
 推送（首次）：
 
-    git remote add origin [https://github.com/EilanYR233/OpenGL.git](https://github.com/ElanYR233/OpenGL.git)
+    git remote add origin <https://github.com/EilanYR233/OpenGL.git>
 
     git push -u origin main
 
