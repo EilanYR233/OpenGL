@@ -34,7 +34,7 @@
 
 \### 2. 拉取代码
 
-    git clone [https://github.com/EilanYR233/OpenGL.git](https://github.com/你的用户名/OpenGL.git)
+    git clone <https://github.com/EilanYR233/OpenGL.git>
 
     cd OpenGL
 
